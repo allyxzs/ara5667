@@ -1,0 +1,10 @@
+name: ara5667
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Road & Pedestrian Safety Chronicler — road & pedestrian safety chronicler with timeline, milestones, notes and retrospective (ARA 5667, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5667:
+    main: src/main.cr
